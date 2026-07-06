@@ -20,7 +20,7 @@ function ProductoCard({ producto, seleccionarProducto }) {
           className="btn btn-primary mt-auto"
           onClick={() => seleccionarProducto(producto)}
         >
-          agregar al carro 
+          mas informacion
         </button>
       </div>
     </div>
